@@ -1,10 +1,11 @@
 {
   "name": "carrito-typescript",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Proyecto carrito de compras con TypeScript",
+  "main": "dist/main.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "start": "npx http-server dist -p $PORT"
   },
   "keywords": [],
   "author": "",
@@ -12,5 +13,8 @@
   "type": "commonjs",
   "devDependencies": {
     "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
   }
 }
