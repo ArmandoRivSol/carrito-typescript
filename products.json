@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Camiseta Deportiva",
+    "description": "Camiseta cómoda y transpirable.",
+    "price": 15.99,
+    "stock": 20,
+    "image": "images/camiseta.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Pantalón Casual",
+    "description": "Pantalón moderno para el día a día.",
+    "price": 25.50,
+    "stock": 15,
+    "image": "images/pantalon.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Gorra de Verano",
+    "description": "Gorra ligera para protegerte del sol.",
+    "price": 10.00,
+    "stock": 30,
+    "image": "images/gorra.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Zapatillas Running",
+    "description": "Zapatillas cómodas para correr.",
+    "price": 55.00,
+    "stock": 12,
+    "image": "images/zapatillas.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Sudadera con Capucha",
+    "description": "Sudadera cálida y moderna.",
+    "price": 35.00,
+    "stock": 10,
+    "image": "images/sudadera.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Reloj Deportivo",
+    "description": "Reloj con funciones de seguimiento deportivo.",
+    "price": 75.00,
+    "stock": 8,
+    "image": "images/reloj.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Mochila Urbana",
+    "description": "Mochila ligera para la ciudad.",
+    "price": 40.00,
+    "stock": 14,
+    "image": "images/mochila.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Auriculares Bluetooth",
+    "description": "Auriculares inalámbricos con buena calidad de sonido.",
+    "price": 60.00,
+    "stock": 20,
+    "image": "images/auriculares.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Botella de Agua",
+    "description": "Botella reutilizable de acero inoxidable.",
+    "price": 12.00,
+    "stock": 25,
+    "image": "images/botella.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Gafas de Sol",
+    "description": "Gafas de sol modernas y ligeras.",
+    "price": 18.50,
+    "stock": 18,
+    "image": "images/gafas.jpg"
+  }
+]
